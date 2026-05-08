@@ -1,6 +1,6 @@
 # Personal Agent Kit
 
-Leon's personal AI agent artifacts — slash-command prompts, behavioral instructions, and Claude Code permissions — packaged as an [APM](https://github.com/microsoft/apm) (Agent Package Manager) module so they deploy consistently across Claude Code, Copilot CLI, and Codex CLI.
+Leon's personal AI agent artifacts — slash-command prompts and behavioral instructions — packaged as an [APM](https://github.com/microsoft/apm) (Agent Package Manager) module so they deploy consistently across Claude Code, Copilot CLI, and Codex CLI.
 
 This is the **personal/public** package. Microsoft-internal artifacts live in a separate private repo.
 
@@ -11,7 +11,6 @@ This is the **personal/public** package. Microsoft-internal artifacts live in a 
 | `apm.yml` | APM package manifest |
 | `*.prompt.md` | Slash-command prompts (commit, create-pr, fix-build, explain, clean-code) |
 | `.apm/instructions/*.instructions.md` | Behavioral rules loaded into every conversation (CORE, TypeScript) |
-| `.claude/settings.local.json` | Claude Code permission allowlist |
 | `CLAUDE.md` | Maintenance guide for agents working in this repo |
 
 ## Install

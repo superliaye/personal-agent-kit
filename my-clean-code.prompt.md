@@ -1,6 +1,7 @@
 ---
 description: Clean up code and docs - remove unused, fix style, improve quality
 allowed-tools: Read, Edit, Grep, Bash(npm:*, rushx:*)
+added_in: 0.1.0
 ---
 
 Clean up code and documentation:

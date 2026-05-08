@@ -1,6 +1,7 @@
 ---
 description: Explain code with clear examples and context
 allowed-tools: Read, Grep, Bash(git:*)
+added_in: 0.1.0
 ---
 
 Explain the code:

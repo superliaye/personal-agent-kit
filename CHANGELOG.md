@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
 ## [Unreleased]
 
+### Removed
+- `.claude/settings.local.json` permission allowlist. Claude Code Auto mode supersedes the need to maintain a per-machine bash allowlist; the file and all docs/conventions referencing it are gone.
+
 ## [0.1.0] - 2026-05-07
 
 ### Added
@@ -15,6 +18,5 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - Two instruction files:
   - `core.instructions.md` (no emojis, evergreen docs, ask before git mutations)
   - `typescript.instructions.md` (no `any`, no `as any`)
-- Claude Code permission allowlist at `.claude/settings.local.json`
 - README with install/spike instructions and file map
 - CLAUDE.md maintenance guide

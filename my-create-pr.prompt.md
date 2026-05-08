@@ -1,6 +1,7 @@
 ---
 description: Create a pull request with detailed description
 allowed-tools: Bash(git:*, gh:*)
+added_in: 0.1.0
 ---
 
 Create a pull request:

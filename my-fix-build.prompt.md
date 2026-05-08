@@ -2,6 +2,7 @@
 description: Analyze and fix build/lint errors
 argument-hint: [optional: specific package]
 allowed-tools: Bash(npm:*, rushx:*, rush:*), Read, Edit, Grep
+added_in: 0.1.0
 ---
 
 Fix build or lint errors:

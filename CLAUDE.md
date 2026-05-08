@@ -9,7 +9,6 @@ Personal AI agent artifacts packaged for cross-agent deployment via [APM](https:
 | `apm.yml` | Package manifest (name, version, dependencies) | Adding APM/MCP dependencies, version bumps |
 | `*.prompt.md` | Slash-command prompts at repo root | Adding/updating slash commands |
 | `.apm/instructions/*.instructions.md` | Always-loaded behavioral rules | Adding/refining global rules |
-| `.claude/settings.local.json` | Claude Code permission allowlist | Whitelisting new bash command patterns |
 | `README.md` | User-facing docs | Structural changes |
 | `CHANGELOG.md` | Change tracking | Each notable change |
 
@@ -24,10 +23,6 @@ Personal AI agent artifacts packaged for cross-agent deployment via [APM](https:
 - Generic, all-language -> append to `.apm/instructions/core.instructions.md`
 - Language-specific -> new file `.apm/instructions/<lang>.instructions.md`
 - High bar: rule must prevent recurring mistakes, not be obvious, apply broadly
-
-**Expanding Claude Code permissions?**
-- Use wildcards: `Bash(tool:*)` not specific commands
-- Never allow: `rm`, `sudo`, `chmod`, `curl`
 
 **Adding a skill (multi-step capability)?**
 - Create `<name>/SKILL.md` at root following the open SKILL.md format

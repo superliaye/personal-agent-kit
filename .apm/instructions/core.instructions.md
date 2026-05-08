@@ -1,3 +1,9 @@
+---
+description: Core repo-agnostic conduct rules — no emojis, evergreen docs, ask before git mutations
+applyTo: "**"
+added_in: 0.1.0
+---
+
 # Core Instructions
 
 ## Rules
