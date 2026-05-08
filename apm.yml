@@ -1,0 +1,7 @@
+name: personal-agent-kit
+version: 0.1.0
+description: Leon's personal AI agent artifacts — slash-command prompts and behavioral instructions, deployed across Claude Code, Copilot CLI, and Codex CLI via APM.
+
+dependencies:
+  apm: []
+  mcp: []

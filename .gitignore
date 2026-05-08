@@ -1,0 +1,7 @@
+apm.lock.yaml
+.DS_Store
+Thumbs.db
+*.local.*
+!.claude/settings.local.json
+.vscode/
+.idea/
